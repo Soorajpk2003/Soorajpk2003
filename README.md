@@ -17,6 +17,9 @@ Explores workforce metrics and HR reporting. Focuses on communicating employee t
 ### [Data Job Analysis Using SQL](https://github.com/Soorajpk2003/data-job-analysis-using-sql)
 Explores data analyst job market questions using SQL queries.
 
+### [Customer Retention Cohort Analysis](https://github.com/Soorajpk2003/customer-retention-cohort-analysis)
+Built a reproducible Python cohort analysis of 4,338 identified customers across 13 monthly cohorts, with a retention heatmap and business interpretation.
+
 ## Technical skills
 
 | Area | Tools and methods |
