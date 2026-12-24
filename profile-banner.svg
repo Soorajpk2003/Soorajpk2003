@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10243a"/><stop offset="1" stop-color="#155d70"/></linearGradient>
+    <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#28798b"/><stop offset="1" stop-color="#65d6c2"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity=".08"/></pattern>
+  </defs>
+  <rect width="1000" height="230" rx="16" fill="url(#bg)"/>
+  <rect width="1000" height="230" rx="16" fill="url(#grid)"/>
+  <rect x="36" y="43" width="5" height="137" rx="2" fill="#65d6c2"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="62" y="77" font-size="16" font-weight="bold" letter-spacing="3" fill="#82e2d2">DATA ANALYTICS PORTFOLIO</text>
+    <text x="59" y="131" font-size="48" font-weight="bold" fill="#ffffff">Sooraj P K</text>
+    <text x="62" y="166" font-size="20" fill="#d4e8ee">SQL  ·  Python  ·  Power BI  ·  Excel</text>
+  </g>
+  <g fill="url(#bar)" opacity=".85">
+    <rect x="689" y="149" width="33" height="45" rx="4"/><rect x="735" y="126" width="33" height="68" rx="4"/>
+    <rect x="781" y="137" width="33" height="57" rx="4"/><rect x="827" y="96" width="33" height="98" rx="4"/>
+    <rect x="873" y="77" width="33" height="117" rx="4"/><rect x="919" y="44" width="33" height="150" rx="4"/>
+  </g>
+  <path d="M680 135L750 106 799 115 843 77 891 60 940 27" fill="none" stroke="#d2fff4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
