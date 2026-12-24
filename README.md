@@ -1,123 +1,46 @@
-<h1 align="center">👋 Hi, I'm Sooraj P K</h1>
+# Sooraj P K
 
-<h3 align="center">
-📊 Data Analyst | 📈 Business Intelligence Enthusiast | 🚀 Analytics Trainer
-</h3>
+**Data Analyst | SQL · Python · Power BI · Excel**
 
-<p align="center">
-Passionate about transforming raw data into meaningful insights that drive smarter business decisions.
-<br><br>
-Experienced in <b>Data Analysis, Visualization, Dashboard Development, and Analytics Training</b>
-using Python, SQL, Power BI, and Excel.
-<br><br>
-Currently exploring <b>Machine Learning, AI, and Deep Learning</b> while building real-world data projects.
-</p>
+Bangalore, India · Open to Data Analyst opportunities across India
 
----
+I turn raw data into clear reports and actionable business insights. My experience spans social media analytics, HR reporting and hands-on training in analytics tools.
 
-## 🚀 About Me
+## Featured projects
 
-- 📊 Data Analyst Trainer with practical industry-focused teaching
-- 📈 Skilled in data cleaning, visualization & business reporting
-- 🧠 Continuously learning Machine Learning & AI technologies
-- 💡 Passionate about solving business problems using data
-- 🎯 Focused on creating impactful dashboards and insights
+### [Retail Sales and Customer Analytics](https://github.com/Soorajpk2003/retail-sales-customer-analytics)
+Analyzed 541,909 retail transaction lines with Python and SQLite. Built reusable SQL reports for monthly sales, products, countries and cancellations, plus customer segmentation and a Power BI build guide.
 
----
+### [HR Data Analysis](https://github.com/Soorajpk2003/HR-Data-Analysis)
+Explores workforce metrics and HR reporting. Focuses on communicating employee trends through data analysis and visualization.
 
-## 🛠️ Languages & Tools
+### [Data Job Analysis Using SQL](https://github.com/Soorajpk2003/data-job-analysis-using-sql)
+Explores data analyst job market questions using SQL queries.
 
-<p align="center">
+## Technical skills
 
-<!-- Programming -->
-<a href="https://www.python.org" target="_blank">
-  <img src="https://skillicons.dev/icons?i=python" alt="python" width="55" height="55"/>
-</a>
+| Area | Tools and methods |
+| --- | --- |
+| Querying | SQL, MySQL, SQL Server, SQLite |
+| Analysis | Python, pandas, Excel, Power Query, exploratory data analysis |
+| Visualization | Power BI, Tableau, Matplotlib, Seaborn |
+| Workflow | Data cleaning, data modeling, KPI reporting, Git, GitHub |
 
-<a href="https://scikit-learn.org/" target="_blank">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" 
-  alt="scikit-learn" width="55" height="55"/>
-</a>
+## Experience
 
-<!-- Databases -->
-<a href="https://www.mysql.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="55" height="55"/>
-</a>
+**Data Analyst Trainer** · G-TEC Computer Education · May 2025–Present
 
-<a href="https://www.mongodb.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb" width="55" height="55"/>
-</a>
+- Deliver practical training in Excel, Power BI, SQL and Python.
+- Mentor 50+ students through analytics projects and reporting workflows.
 
-<!-- BI -->
-<a href="https://powerbi.microsoft.com/" target="_blank">
-  <img src="https://github.com/microsoft/PowerBI-Icons/raw/main/SVG/Power-BI.svg" 
-  alt="powerbi" width="55" height="55"/>
-</a>
+**Data Analyst Intern** · NullClass · September 2024–January 2025
 
-<!-- Data Tools -->
-<a href="https://pandas.pydata.org/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" 
-  alt="pandas" width="55" height="55"/>
-</a>
+- Analyzed social media engagement using Python and SQL and built dashboards to explore high engagement posts.
 
-<a href="https://numpy.org/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" 
-  alt="numpy" width="55" height="55"/>
-</a>
+## Education
 
-<!-- Visualization -->
-<a href="https://matplotlib.org/" target="_blank">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg" 
-  alt="matplotlib" width="55" height="55"/>
-</a>
+Bachelor of Commerce (Cooperation) · Kannur University · 2024
 
-<a href="https://seaborn.pydata.org/" target="_blank">
-  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" 
-  alt="seaborn" width="55" height="55"/>
-</a>
+## Contact
 
-<!-- Other -->
-<a href="https://git-scm.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=git" alt="git" width="55" height="55"/>
-</a>
-
-<a href="https://jupyter.org/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original-wordmark.svg" 
-  alt="jupyter" width="55" height="55"/>
-</a>
-
-</p>
-
----
-
-## 📌 What I Do
-
-✔ Data Cleaning & Preprocessing  
-✔ Interactive Dashboard Development  
-✔ Business Intelligence Reporting  
-✔ Data Visualization & Insights  
-✔ Analytics Training & Mentoring  
-
----
-
-## 🌱 Currently Learning
-
-- 🤖 Machine Learning
-- 🧠 Deep Learning
-- ⚡ Artificial Intelligence
-- 📊 Advanced Power BI
-- ☁️ Data Engineering Basics
-
----
-
-## 📫 Connect With Me
-
-<p align="center">
-📧 <b>soorajpk49@gmail.com</b>
-<br>
-📍 Bangalore, India
-</p>
-
----
-
-<h3 align="center">✨ “Turning Data Into Decisions” ✨</h3>
+[Email me](mailto:soorajpk49@gmail.com) · Bangalore, India
