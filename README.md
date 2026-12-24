@@ -1,3 +1,5 @@
+![Sooraj P K Data Analytics Portfolio](./profile-banner.svg)
+
 # Sooraj P K
 
 **Data Analyst | SQL · Python · Power BI · Excel**
